@@ -1,0 +1,872 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1"><b>&lt;!DOCTYPE html&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;html lang="de"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;head&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;title&gt;TK Kapitalwerte – Unabhängige Vermögensberatung&lt;/title&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;style&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>:root {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>--primary: #0b2545;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>--accent: #b08a3c;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>--light: #f5f5f7;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>--text: #222222;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>* {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>box-sizing: border-box;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>body {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--text);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: white;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>line-height: 1.6;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>a {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: inherit;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>text-decoration: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* HEADER / NAV */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>header {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>position: sticky;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>top: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>z-index: 1000;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: rgba(255,255,255,0.96);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>backdrop-filter: blur(10px);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-bottom: 1px solid #e2e2e2;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.nav-inner {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>max-width: 1100px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin: 0 auto;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: flex;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>align-items: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>justify-content: space-between;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 12px 20px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.logo {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-weight: 700;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>letter-spacing: 0.08em;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.9rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>text-transform: uppercase;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.nav-links {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: flex;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 18px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.9rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.nav-links a {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 6px 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-bottom: 2px solid transparent;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.nav-links a:hover {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-bottom-color: var(--accent);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.nav-cta {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 8px 16px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 999px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: white;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.9rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-left: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.nav-cta:hover {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: #07172b;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.menu-toggle {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 1.5rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>cursor: pointer;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* HERO */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: var(--light);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-bottom: 1px solid #e2e2e2;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero-inner {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>max-width: 1100px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin: 0 auto;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 70px 20px 60px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 40px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>align-items: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero-kicker {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>text-transform: uppercase;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>letter-spacing: 0.18em;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.8rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--accent);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero h1 {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: clamp(2rem, 3.1vw, 2.6rem);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 16px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero p {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 1rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>max-width: 520px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 26px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero-buttons {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: flex;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>flex-wrap: wrap;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 12px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.btn-primary {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: white;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 12px 22px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 999px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>cursor: pointer;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.btn-primary:hover {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: #07172b;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.btn-secondary {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: transparent;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 999px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 11px 20px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border: 1px solid var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>cursor: pointer;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.btn-secondary:hover {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: white;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero-meta {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-top: 16px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.9rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #555;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero-photo-wrapper {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>text-align: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.hero-photo {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>width: 100%;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>max-width: 360px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>box-shadow: 0 18px 45px rgba(0,0,0,0.18);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* SECTIONS GENERIC */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>section {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 60px 20px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.section-inner {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>max-width: 1100px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin: 0 auto;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.section-title {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 1.6rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 18px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.section-intro {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>max-width: 650px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #555;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 30px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* ABOUT */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.about-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 40px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>align-items: start;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.about-meta {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #555;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-top: 12px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.pill-list {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: flex;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>flex-wrap: wrap;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 8px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-top: 16px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.pill {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 6px 12px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.8rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 999px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: #eef1f6;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #3a4a66;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* CARDS */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.card-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>grid-template-columns: repeat(3, minmax(0, 1fr));</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 24px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.card {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border: 1px solid #e0e2e8;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 20px 18px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: white;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.card h3 {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 1rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 8px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.card p {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #555;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* VALUES */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.values-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>grid-template-columns: repeat(4, minmax(0, 1fr));</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 18px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.value-box {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: #0f315b;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: white;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 18px 16px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.9rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.value-box h3 {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 6px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #f7f1e3;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* MANDAT */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.steps {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>grid-template-columns: repeat(3, minmax(0, 1fr));</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 20px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-top: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.step {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>background: #fafafa;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 16px 14px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border: 1px solid #ebebeb;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.93rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.step span {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: inline-block;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.8rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-weight: 600;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--accent);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 4px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>text-transform: uppercase;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>letter-spacing: 0.1em;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* BLOG */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.blog-layout {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>grid-template-columns: minmax(0, 3.5fr) minmax(0, 2fr);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 40px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.blog-article h3 {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 1.2rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.blog-article p {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 12px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.96rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #444;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.blog-meta {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.85rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #777;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 16px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.blog-image {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>width: 100%;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>box-shadow: 0 12px 30px rgba(0,0,0,0.15);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.blog-note {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.8rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #777;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-top: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* KONTAKT */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.contact-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 40px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>form {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 12px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>label {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.85rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-weight: 600;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 2px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>input, textarea {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>width: 100%;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 9px 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-radius: 6px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border: 1px solid #ced4dd;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-family: inherit;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>textarea {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>min-height: 120px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>resize: vertical;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.contact-details p {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin-bottom: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.contact-details strong {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: var(--primary);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* FOOTER */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>footer {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>border-top: 1px solid #e1e1e1;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>padding: 20px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>font-size: 0.8rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>color: #777;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>.footer-inner {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>max-width: 1100px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>margin: 0 auto;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>display: flex;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>flex-wrap: wrap;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>gap: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>justify-content: space-between;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>/* RESPONSIVE */</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>@media (max-width: 900px) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.hero-inner,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.about-grid,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.blog-layout,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.contact-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>grid-template-columns: 1fr;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.hero-inner {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>padding-top: 50px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.hero-photo-wrapper {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>order: -1;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.card-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>grid-template-columns: 1fr 1fr;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.values-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>grid-template-columns: 1fr 1fr;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.steps {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>grid-template-columns: 1fr 1fr;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>@media (max-width: 680px) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.card-grid,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.values-grid,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.steps {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>grid-template-columns: 1fr;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.nav-links {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>position: absolute;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>top: 54px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>right: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>left: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>background: white;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>flex-direction: column;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>padding: 10px 20px 14px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>border-bottom: 1px solid #ddd;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>display: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.nav-links.open {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>display: flex;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.menu-toggle {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>display: block;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>.nav-cta {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>margin-left: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/style&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;/head&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;body&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b>&lt;header&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;div class="nav-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div class="logo"&gt;TK Kapitalwerte&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;nav&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="menu-toggle" onclick="toggleMenu()"&gt;☰&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="nav-links" id="nav-links"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;a href="#start"&gt;Start&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;a href="#about"&gt;Über mich&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;a href="#leistungen"&gt;Leistungen&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;a href="#philosophie"&gt;Anlagephilosophie&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;a href="#mandat"&gt;Mandat&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;a href="#blog"&gt;Blog&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;a href="#kontakt"&gt;Kontakt&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;a href="#kontakt" class="nav-cta"&gt;Erstgespräch&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/nav&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;/header&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b>&lt;main&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;!-- HERO / START --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;section class="hero" id="start"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div class="hero-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="hero-kicker"&gt;Unabhängige Vermögensberatung&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;h1&gt;Vermögen braucht Richtung – und Erfahrung.&lt;/h1&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>TK Kapitalwerte steht für persönliche, bankenunabhängige Vermögensberatung</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>für vermögende Privatkunden, Unternehmerfamilien und Stiftungen.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>Mit über 30 Jahren Erfahrung in den Kapitalmärkten.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="hero-buttons"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;a href="#kontakt"&gt;&lt;button class="btn-primary"&gt;Unverbindliches Erstgespräch&lt;/button&gt;&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;a href="#philosophie"&gt;&lt;button class="btn-secondary"&gt;Anlagephilosophie ansehen&lt;/button&gt;&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="hero-meta"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>30+ Jahre Erfahrung · Bankkaufmann &amp;amp; Bankbetriebswirt · Persönliche Betreuung durch den Inhaber</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="hero-photo-wrapper"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;!-- WICHTIG: Datei tk_blog_image.jpeg im selben Ordner wie diese HTML ablegen --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;img src="tk_blog_image.jpeg" alt="Thomas Kickermann in der Beratung" class="hero-photo"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/section&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;!-- ÜBER MICH --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;section id="about"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div class="section-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;h2 class="section-title"&gt;Über mich&lt;/h2&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="about-grid"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Mein Name ist &lt;strong&gt;Thomas Kickermann&lt;/strong&gt;, Gründer und Geschäftsführer der</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>TK Kapitalwerte GmbH. Seit über 25 Jahren begleite ich vermögende Privatkunden,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Unternehmer und Familien bei der Strukturierung, dem Schutz und dem langfristigen</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Aufbau ihres Vermögens.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Stationen bei internationalen Instituten wie der Credit Suisse sowie Führungsfunktionen</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>bei der Landesbank Berlin und der Berliner Sparkasse haben mir gezeigt, wie wichtig echte</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Unabhängigkeit und klare Werte in der Vermögensberatung sind. Heute berate ich meine</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Mandant:innen banken- und produktunabhängig – immer mit dem Ziel, Komplexität zu reduzieren</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>und klare Entscheidungen zu ermöglichen.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;div class="about-meta"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;strong&gt;Qualifikationen:&lt;/strong&gt;&lt;br&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Bankkaufmann · Bankbetriebswirt · Managementstudium (BA) · Certified Relationship Manager (CS)</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;div class="pill-list"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div class="pill"&gt;30+ Jahre Kapitalmarkterfahrung&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div class="pill"&gt;Vermögende Privatkunden&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div class="pill"&gt;Unternehmerfamilien &amp;amp; Stiftungen&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div class="pill"&gt;Persönliche Betreuung&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3 style="color: var(--primary); margin-bottom: 10px;"&gt;Ausgewählte Stationen&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;ul style="list-style: none; padding-left: 0; font-size: 0.95rem; color:#555;"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;Seit 2021&lt;/strong&gt; – Geschäftsführer TK Kapitalwerte GmbH – Partner der isFINANCE AG&lt;/li&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;Seit 2020&lt;/strong&gt; – Geschäftsführer TK Vermögenswerte GmbH&lt;/li&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;2013–2019&lt;/strong&gt; – Berater Wertpapierhandelsbanken&lt;/li&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;2003–2013&lt;/strong&gt; – Direktor, Credit Suisse&lt;/li&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;1998–2003&lt;/strong&gt; – Leiter Vermögensanlagecenter, Landesbank Berlin&lt;/li&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;li&gt;&lt;strong&gt;1996–1998&lt;/strong&gt; – Filialleiter, Berliner Sparkasse&lt;/li&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/section&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;!-- LEISTUNGEN --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;section id="leistungen" style="background: var(--light);"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div class="section-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;h2 class="section-title"&gt;Leistungen&lt;/h2&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;p class="section-intro"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>Vermögensfragen sind selten eindimensional. Ich denke Ihr Gesamtvermögen immer</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>ganzheitlich – über Banken, Anlageklassen und Generationen hinweg.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="card-grid"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="card"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Anlageberatung &amp;amp; Portfolioaufbau&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Maßgeschneiderte Portfolios, abgestimmt auf Ihre Ziele, Risikobereitschaft und Lebenssituation –</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>banken- und produktunabhängig. Im Mittelpunkt stehen langfristige Strategien statt kurzfristiger Trends.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="card"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Portfolio- &amp;amp; Vermögensanalyse&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Analyse Ihrer bestehenden Anlagen: Erkennen von Klumpenrisiken, Kostenfallen und</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Optimierungspotenzialen. Darauf aufbauend entwickle ich eine klare Struktur für Ihr Gesamtvermögen.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="card"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Vermögens- &amp;amp; Nachfolgeplanung&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Begleitung bei komplexen Vermögensstrukturen, Family Offices, Stiftungen und</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Vermögensübergaben. Auf Wunsch unter Einbindung Ihrer steuerlichen und rechtlichen Berater.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="card"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Immobilien &amp;amp; Finanzierung&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Einschätzung von Immobilieninvestitionen im Kontext Ihres Gesamtvermögens</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>sowie Koordination mit Finanzierungspartnern und Banken.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="card"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Koordination Ihres Expertennetzwerks&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Zusammenarbeit mit Steuerberatern, Rechtsanwälten, Notaren und Family Offices,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>damit alle Beteiligten in dieselbe Richtung arbeiten – Ihre.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="card"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Laufende Begleitung&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Regelmäßige Gespräche, Monitoring und Reporting Ihrer Vermögensstruktur. Anpassung</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Ihrer Strategie an Marktveränderungen und persönliche Lebensereignisse.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/section&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;!-- ANLAGEPHILOSOPHIE --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;section id="philosophie"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div class="section-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;h2 class="section-title"&gt;Anlagephilosophie&lt;/h2&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;p class="section-intro"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>Meine Beratung folgt klaren Prinzipien. Sie sorgen dafür, dass Entscheidungen nachvollziehbar,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>transparent und langfristig tragfähig sind.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="values-grid"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="value-box"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Verantwortung&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Ich empfehle nur, was ich für mich selbst oder meine Familie genauso entscheiden würde.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Verantwortung bedeutet für mich, langfristig an Ihrer Seite zu stehen.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="value-box"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Integrität&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Kein Produktzwang, keine versteckten Interessen. Ihre Ziele und Ihr Vermögen stehen im Mittelpunkt</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>– nicht Vertriebsziele oder Provisionstabellen.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="value-box"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Transparenz&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Klare Sprache statt Fachjargon, nachvollziehbare Strategien und transparente Kostenstrukturen.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Sie sollen jederzeit verstehen, wie Ihr Vermögen arbeitet.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="value-box"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Kompetenz&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Fundierte Ausbildung, jahrzehntelange Markterfahrung und kontinuierliche Weiterbildung</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>bilden das Fundament jeder Empfehlung.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/section&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;!-- MANDAT --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;section id="mandat" style="background: var(--light);"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div class="section-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;h2 class="section-title"&gt;Mandatsablauf &amp;amp; Zusammenarbeit&lt;/h2&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;p class="section-intro"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>Eine gute Zusammenarbeit beginnt mit Klarheit – über Ziele, über den Weg dorthin und über die Rollen,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>die alle Beteiligten übernehmen.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="steps"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="step"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;span&gt;Schritt 1&lt;/span&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;strong&gt;Unverbindliches Erstgespräch&lt;/strong&gt;&lt;br&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>Kennenlernen, Verständnis Ihrer Situation, Ziele und Fragestellungen. Auf Wunsch telefonisch,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>per Videocall oder persönlich in Berlin.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="step"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;span&gt;Schritt 2&lt;/span&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;strong&gt;Analyse &amp;amp; Strategie&lt;/strong&gt;&lt;br&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>Sichtung Ihrer Unterlagen, Analyse der Vermögensstruktur und Erarbeitung eines Vorschlags für die</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>zukünftige Ausrichtung Ihres Vermögens.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="step"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;span&gt;Schritt 3&lt;/span&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;strong&gt;Umsetzung &amp;amp; Begleitung&lt;/strong&gt;&lt;br&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>Begleitung bei der Umsetzung – inklusive Abstimmung mit Banken und anderen Partnern –</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>sowie laufende Betreuung und regelmäßige Gespräche.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div style="margin-top: 28px; font-size: 0.93rem; color:#555;"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;strong&gt;Vergütung:&lt;/strong&gt;&lt;br&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>Die Vergütung der Beratung erfolgt transparent und nachvollziehbar. Details erläutere ich Ihnen gerne</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>im persönlichen Gespräch – inklusive möglicher Interessenkonflikte und deren Vermeidung.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/section&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;!-- BLOG --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;section id="blog"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div class="section-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;h2 class="section-title"&gt;Blog&lt;/h2&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;p class="section-intro"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>Aktuelle Gedanken zu Kapitalmärkten, Vermögensstrukturierung und der Rolle persönlicher Beratung</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>in einer zunehmend digitalen Finanzwelt.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="blog-layout"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;article class="blog-article"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;h3&gt;Warum persönliche Vermögensberatung heute wichtiger ist als je zuvor&lt;/h3&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;div class="blog-meta"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Kategorie: Kommentar · Erscheinungsdatum: &lt;!-- Datum hier eintragen --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>In einer Zeit, in der Finanzmärkte immer komplexer werden, suchen viele Anleger nach Orientierung.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Automatisierte Lösungen, Robo-Advisor und Social-Media-Finanzexperten schaffen zwar eine enorme</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Informationsfülle, doch echte Klarheit entsteht selten durch mehr Informationen – sondern durch</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>die richtige Einordnung.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Erfahrene Vermögensberater bringen nicht nur Fachwissen, sondern vor allem Erfahrung,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Marktverständnis und ein Gespür für individuelle Lebenssituationen mit. Genau hier entsteht der</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Unterschied zwischen einer Standardlösung und einer maßgeschneiderten, langfristig tragfähigen Strategie.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Ein guter Berater kennt nicht nur Produkte – er versteht Menschen, Lebenswege und Ziele. Er schafft</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Vertrauen, Struktur und Sicherheit. Werte, die in unserer schnelllebigen Finanzwelt immer seltener,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>aber gleichzeitig umso wertvoller werden.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Persönliche Vermögensberatung bedeutet deshalb nicht, gegen Digitalisierung zu arbeiten,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>sondern diese sinnvoll zu nutzen: als Werkzeug, nicht als Ersatz. Digitale Tools können Prozesse</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>effizienter machen – die Verantwortung für gute Entscheidungen bleibt jedoch beim Menschen.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Deshalb gilt heute mehr denn je: Vermögen braucht keine Trend-Investments – es braucht Richtung,</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Erfahrung und einen verlässlichen Ansprechpartner an Ihrer Seite.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;div class="blog-note"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Hinweis: Diese Ausführungen stellen keine Anlageberatung oder Aufforderung zum Kauf oder Verkauf von</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Wertpapieren dar, sondern dienen ausschließlich Informationszwecken.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/article&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;img src="tk_blog_image.jpeg" alt="Thomas Kickermann bei der Arbeit" class="blog-image"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p style="font-size:0.85rem; color:#666; margin-top:8px;"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Thomas Kickermann – Gründer und Geschäftsführer der TK Kapitalwerte GmbH.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/section&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;!-- KONTAKT --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;section id="kontakt" style="background: var(--light);"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div class="section-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;h2 class="section-title"&gt;Kontakt &amp;amp; Erstgespräch&lt;/h2&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;p class="section-intro"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>Ob wir zueinander passen, zeigt sich nie in einer Website, sondern im persönlichen Austausch.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>Ich freue mich auf Ihre Nachricht.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/p&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;div class="contact-grid"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;form&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;label for="name"&gt;Name&lt;/label&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;input id="name" type="text" name="name" placeholder="Ihr Name"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;label for="email"&gt;E-Mail&lt;/label&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;input id="email" type="email" name="email" placeholder="Ihre E-Mail-Adresse"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;label for="telefon"&gt;Telefon (optional)&lt;/label&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;input id="telefon" type="text" name="telefon" placeholder="Für einen Rückruf"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;label for="nachricht"&gt;Nachricht&lt;/label&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;textarea id="nachricht" name="nachricht" placeholder="Worum geht es Ihnen?"&gt;&lt;/textarea&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div style="font-size:0.8rem; color:#777;"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>Mit dem Absenden Ihrer Nachricht erklären Sie sich einverstanden, dass Ihre Angaben zur</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>Beantwortung Ihrer Anfrage elektronisch verarbeitet werden. Weitere Informationen finden Sie</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>in der Datenschutzerklärung.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                            </span>&lt;button type="submit" class="btn-primary"&gt;Nachricht senden&lt;/button&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/form&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;div class="contact-details"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;&lt;strong&gt;TK Kapitalwerte GmbH&lt;/strong&gt;&lt;br&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;!-- Hier Adresse eintragen --&gt;&lt;br&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Berlin</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;strong&gt;E-Mail:&lt;/strong&gt; &lt;!-- E-Mail-Adresse eintragen --&gt;&lt;br&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>&lt;strong&gt;Telefon:&lt;/strong&gt; &lt;!-- Telefonnummer eintragen --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>Auf Wunsch vereinbare ich mit Ihnen ein unverbindliches Erstgespräch –</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                        </span>telefonisch, per Videokonferenz oder persönlich in Berlin.</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                    </span>&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">                </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/section&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b>&lt;/main&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b>&lt;footer&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;div class="footer-inner"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div&gt;© &lt;span id="jahr"&gt;&lt;/span&gt; TK Kapitalwerte GmbH · Alle Rechte vorbehalten.&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;!-- Hier Links zu Impressum &amp; Datenschutz ergänzen --&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;a href="#"&gt;Impressum&lt;/a&gt; ·</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">            </span>&lt;a href="#"&gt;Datenschutz&lt;/a&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;/footer&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b>&lt;script&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>// Mobile-Menü</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>function toggleMenu() {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>var nav = document.getElementById('nav-links');</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>nav.classList.toggle('open');</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>// aktuelles Jahr im Footer</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>document.getElementById('jahr').textContent = new Date().getFullYear();</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;/script&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b>&lt;/body&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;/html&gt;</b></span></p>
+</body>
+</html>
